@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiago Lessenko | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="brand">
+      <span class="brand-mark">TL</span>
+      <span class="brand-name">Thiago Lessenko</span>
+    </a>
+    <nav class="menu" id="mainMenu" aria-label="Navegação principal">
+      <a class="menu-item active" href="#inicio">Home</a>
+      <a class="menu-item" href="#projetos">Projetos</a>
+      <a class="menu-item" href="#skills">Skills</a>
+      <a class="menu-item" href="#certificados">Certificados</a>
+      <a class="menu-item" href="#sobre">Sobre</a>
+      <a class="menu-item" href="#contato">Contato</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponível para projetos
+        </div>
+        <h1>THIAGO<br><span class="text-brand">LESSENKO</span></h1>
+        <h2>BACKEND / FULLSTACK DEVELOPER</h2>
+        <p>
+          Olá, eu sou o Thiago. Desenvolvo sistemas robustos, escaláveis e focados em resultado.
+          Atuo com backend e aplicações fullstack, sempre priorizando qualidade de código,
+          performance e uma experiência de produto consistente.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          <a href="#contato" class="btn btn-ghost">Entrar em Contato</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Projetos</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Anos de exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Comprometido</span>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero-photo" aria-label="Foto de perfil">
+        <div class="photo-ring"></div>
+        <img src="public/Eu_capa.jpg" alt="Foto Thiago Lessenko">
+        <div class="photo-dots"></div>
+      </figure>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section section-wrap" id="projetos">
+      <div class="section-header">
+        <span class="section-tag">Portfólio</span>
+        <h2 class="section-title">Projetos <span class="text-brand">em Destaque</span></h2>
+        <p class="section-sub">Seleção de projetos reais desenvolvidos com foco em performance e experiência do usuário.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card is-featured">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder p-green">
+              <i class="fas fa-chart-line project-icon-big"></i>
+            </div>
+            <span class="project-badge badge-green">Realtime</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span>
+            </div>
+            <h3>TL Cifras</h3>
+            <p>Plataforma financeira com atualização em tempo real, dashboards interativos e gestão de dados robusta para controle de finanças pessoais e empresariais.</p>
+            <div class="project-links">
+              <a href="https://www.tlcifras.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
+                <i class="fas fa-external-link-alt"></i> Ver Projeto
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder p-blue">
+              <i class="fas fa-couch project-icon-big"></i>
+            </div>
+            <span class="project-badge badge-blue">Site Real</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3>Espaço Móveis Planejados</h3>
+            <p>Site institucional completo para empresa de móveis planejados, com catálogo de produtos, galeria de projetos e formulário de orçamento integrado.</p>
+            <div class="project-links">
+              <a href="https://www.espacomoveisplanejados.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
+                <i class="fas fa-external-link-alt"></i> Ver Projeto
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder p-purple">
+              <i class="fas fa-box-open project-icon-big"></i>
+            </div>
+            <span class="project-badge badge-purple">ERP</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+            </div>
+            <h3>Meurer MakeUp</h3>
+            <p>Sistema ERP completo para gestão de salão de beleza: controle de estoque, agendamentos, clientes e relatórios financeiros integrados.</p>
+            <div class="project-links">
+              <a href="https://make-frontend.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
+                <i class="fas fa-external-link-alt"></i> Ver Projeto
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-wrap" id="skills">
+      <div class="section-header">
+        <span class="section-tag">Competências</span>
+        <h2 class="section-title">Hard Skills & <span class="text-brand">Soft Skills</span></h2>
+        <p class="section-sub">Tecnologias que domino e habilidades que me definem como profissional.</p>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-col">
+          <div class="skills-group-title"><i class="fas fa-code"></i> Hard Skills</div>
+          <div class="hard-skills-grid">
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-react skill-ico" style="color:#61dafb"></i>
+                <span>React</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-node-js skill-ico" style="color:#68a063"></i>
+                <span>Node.js</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-js-square skill-ico" style="color:#f7df1e"></i>
+                <span>JavaScript</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fas fa-database skill-ico" style="color:#4db33d"></i>
+                <span>MongoDB</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-html5 skill-ico" style="color:#e34c26"></i>
+                <span>HTML5</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-css3-alt skill-ico" style="color:#264de4"></i>
+                <span>CSS3</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-git-alt skill-ico" style="color:#f34f29"></i>
+                <span>Git</span>
+                <span class="skill-pct">82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fas fa-server skill-ico" style="color:#4b87ff"></i>
+                <span>REST APIs</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <div class="skills-group-title"><i class="fas fa-brain"></i> Soft Skills</div>
+          <div class="soft-skills-list">
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-comments"></i></div>
+              <div class="soft-skill-info">
+                <strong>Comunicação</strong>
+                <p>Transmito ideias técnicas de forma clara, tanto para times quanto para clientes.</p>
+              </div>
+            </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-lightbulb"></i></div>
+              <div class="soft-skill-info">
+                <strong>Resolução de Problemas</strong>
+                <p>Analiso desafios complexos e encontro soluções criativas e eficientes.</p>
+              </div>
+            </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-users"></i></div>
+              <div class="soft-skill-info">
+                <strong>Trabalho em Equipe</strong>
+                <p>Colaboro bem em times ágeis, contribuindo com qualidade e comprometimento.</p>
+              </div>
+            </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-sync-alt"></i></div>
+              <div class="soft-skill-info">
+                <strong>Adaptabilidade</strong>
+                <p>Me adapto rapidamente a novas tecnologias, metodologias e ambientes.</p>
+              </div>
+            </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-clock"></i></div>
+              <div class="soft-skill-info">
+                <strong>Gestão de Tempo</strong>
+                <p>Organizo prioridades e entregas com foco em prazos e qualidade.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICADOS -->
+    <section class="section section-wrap" id="certificados">
+      <div class="section-header">
+        <span class="section-tag">Formação</span>
+        <h2 class="section-title">Certificados & <span class="text-brand">Conquistas</span></h2>
+        <p class="section-sub">Cursos, formações e certificações que comprovam minha evolução contínua.</p>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a3a6e,#0d2040)">
+            <i class="fab fa-react" style="color:#61dafb;font-size:1.8rem"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Rocketseat</span>
+            <h4>Ignite React</h4>
+            <p>Formação completa em React com hooks, context, performance e boas práticas.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2024</span>
+          </div>
+          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a4a2e,#0d2818)">
+            <i class="fab fa-node-js" style="color:#68a063;font-size:1.8rem"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Rocketseat</span>
+            <h4>Ignite Node.js</h4>
+            <p>Backend com Node.js, APIs REST, autenticação JWT, MongoDB e boas práticas.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2024</span>
+          </div>
+          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#2a1a3e,#180d2e)">
+            <i class="fab fa-js" style="color:#f7df1e;font-size:1.8rem"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Alura</span>
+            <h4>JavaScript Avançado</h4>
+            <p>ES6+, programação assíncrona, manipulação de DOM e padrões de projeto.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
+          </div>
+          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a2e4a,#0d1a2e)">
+            <i class="fas fa-database" style="color:#4db33d;font-size:1.8rem"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">MongoDB University</span>
+            <h4>MongoDB Developer</h4>
+            <p>Modelagem NoSQL, agregações, índices e boas práticas de banco de dados.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
+          </div>
+          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#2a1a1a,#2e0d0d)">
+            <i class="fab fa-git-alt" style="color:#f34f29;font-size:1.8rem"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">GitHub Learning Lab</span>
+            <h4>Git & GitHub</h4>
+            <p>Versionamento, branching, pull requests, CI/CD e colaboração em projetos.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
+          </div>
+          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card cert-add">
+          <div class="cert-add-inner">
+            <i class="fas fa-plus-circle"></i>
+            <p>Adicione seus certificados aqui</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section section-wrap" id="sobre">
+      <div class="section-header">
+        <span class="section-tag">Quem sou</span>
+        <h2 class="section-title">Sobre <span class="text-brand">Mim</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-photo-col">
+          <div class="about-img-wrap">
+            <img src="public/Eu_capa.jpg" alt="Thiago Lessenko">
+            <div class="about-img-glow"></div>
+          </div>
+          <div class="about-socials">
+            <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" title="E-mail"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <p class="about-lead">
+            Sou um desenvolvedor backend e fullstack apaixonado por criar soluções digitais que realmente funcionam e entregam valor.
+          </p>
+          <p>
+            Com foco em qualidade de código, performance e escalabilidade, atuo no desenvolvimento de aplicações web robustas — desde o planejamento da arquitetura até o deploy em produção. Tenho experiência com projetos reais, tanto para clientes externos quanto em iniciativas próprias.
+          </p>
+          <p>
+            Estou sempre em busca de aprender novas tecnologias e metodologias. Acredito que um bom desenvolvedor é aquele que resolve problemas de forma elegante e eficiente, não apenas quem escreve código.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Joinville, SC – Brasil</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Análise e Desenvolvimento de Sistemas</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-briefcase"></i>
+              <span>Disponível para oportunidades</span>
+            </div>
+          </div>
+          <a href="#contato" class="btn btn-primary" style="margin-top:1.8rem;display:inline-flex;align-items:center;gap:8px;">
+            <i class="fas fa-paper-plane"></i> Vamos Conversar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section-wrap" id="contato">
+      <div class="section-header">
+        <span class="section-tag">Contato</span>
+        <h2 class="section-title">Vamos <span class="text-brand">Trabalhar Juntos?</span></h2>
+        <p class="section-sub">Tem um projeto em mente ou quer bater um papo? Me manda uma mensagem!</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><strong>E-mail</strong><p>thiago@email.com</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div><strong>GitHub</strong><p>github.com/thiago</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div><strong>LinkedIn</strong><p>linkedin.com/in/thiago</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div><strong>WhatsApp</strong><p>(47) 9 9999-9999</p></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nome</label>
+              <input type="text" id="name" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="seu@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto</label>
+            <input type="text" id="subject" placeholder="Sobre o que quer falar?">
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" rows="5" placeholder="Descreva seu projeto ou dúvida..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner section-wrap">
+      <div class="footer-brand">
+        <span class="brand-mark">TL</span>
+        <span>Thiago Lessenko</span>
+      </div>
+      <p>© <span id="year"></span> Thiago Lessenko • Todos os direitos reservados.</p>
+      <div class="footer-socials">
+        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
