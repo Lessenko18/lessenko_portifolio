@@ -31,7 +31,6 @@
       <a class="menu-item" href="#skills">Skills</a>
       <a class="menu-item" href="#certificados">Certificados</a>
       <a class="menu-item" href="#sobre">Sobre</a>
-      <a class="menu-item" href="#contato">Contato</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
       <i class="fas fa-bars"></i>
@@ -56,7 +55,6 @@
         </p>
         <div class="hero-ctas">
           <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-          <a href="#contato" class="btn btn-ghost">Entrar em Contato</a>
         </div>
         <div class="hero-stats">
           <div class="stat">
@@ -83,6 +81,35 @@
       </figure>
     </section>
 
+    <!-- TECH STRIP -->
+    <div class="tech-strip" aria-label="Tecnologias que utilizo">
+      <div class="tech-track">
+        <span class="tech-item"><i class="fab fa-react" style="color:#61dafb"></i><span>React</span></span>
+        <span class="tech-item"><i class="fab fa-node-js" style="color:#68a063"></i><span>Node.js</span></span>
+        <span class="tech-item"><i class="fab fa-js-square" style="color:#f7df1e"></i><span>JavaScript</span></span>
+        <span class="tech-item"><i class="fas fa-database" style="color:#4db33d"></i><span>MongoDB</span></span>
+        <span class="tech-item"><i class="fab fa-python" style="color:#3776ab"></i><span>Python</span></span>
+        <span class="tech-item"><i class="fab fa-java" style="color:#f89820"></i><span>Java</span></span>
+        <span class="tech-item"><i class="fab fa-html5" style="color:#e34c26"></i><span>HTML5</span></span>
+        <span class="tech-item"><i class="fab fa-css3-alt" style="color:#264de4"></i><span>CSS3</span></span>
+        <span class="tech-item"><i class="fab fa-git-alt" style="color:#f34f29"></i><span>Git</span></span>
+        <span class="tech-item"><i class="fab fa-aws" style="color:#ff9900"></i><span>AWS S3</span></span>
+        <span class="tech-item"><i class="fas fa-server" style="color:#4b87ff"></i><span>REST APIs</span></span>
+        <!-- duplicate for seamless loop -->
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-react" style="color:#61dafb"></i><span>React</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-node-js" style="color:#68a063"></i><span>Node.js</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-js-square" style="color:#f7df1e"></i><span>JavaScript</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fas fa-database" style="color:#4db33d"></i><span>MongoDB</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-python" style="color:#3776ab"></i><span>Python</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-java" style="color:#f89820"></i><span>Java</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-html5" style="color:#e34c26"></i><span>HTML5</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-css3-alt" style="color:#264de4"></i><span>CSS3</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-git-alt" style="color:#f34f29"></i><span>Git</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fab fa-aws" style="color:#ff9900"></i><span>AWS S3</span></span>
+        <span class="tech-item" aria-hidden="true"><i class="fas fa-server" style="color:#4b87ff"></i><span>REST APIs</span></span>
+      </div>
+    </div>
+
     <!-- PROJETOS -->
     <section class="section section-wrap" id="projetos">
       <div class="section-header">
@@ -93,11 +120,9 @@
 
       <div class="projects-grid">
 
-        <article class="project-card is-featured">
+        <article class="project-card is-featured electric-border" style="--electric-border-color: #2ecc9a">
           <div class="project-img-wrap">
-            <div class="project-img-placeholder p-green">
-              <i class="fas fa-chart-line project-icon-big"></i>
-            </div>
+            <img src="public/tlcifras.png" alt="TL Cifras" class="project-img">
             <span class="project-badge badge-green">Realtime</span>
           </div>
           <div class="project-body">
@@ -105,23 +130,21 @@
               <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span>
             </div>
             <h3>TL Cifras</h3>
-            <p>Plataforma financeira com atualização em tempo real, dashboards interativos e gestão de dados robusta para controle de finanças pessoais e empresariais.</p>
+            <p>Aplicação full-stack de criação e  compartilhamento de cifras musicais. Frontend em React/Vite, backend em Node.js, banco MongoDB e integração com AWS S3 para armazenamento.</p>
             <div class="project-links">
               <a href="https://www.tlcifras.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
                 <i class="fas fa-external-link-alt"></i> Ver Projeto
               </a>
-              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
+              <a href="https://github.com/Lessenko18/cifras-frontend" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
                 <i class="fab fa-github"></i> GitHub
               </a>
             </div>
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card is-orange electric-border" style="--electric-border-color: #fb923c">
           <div class="project-img-wrap">
-            <div class="project-img-placeholder p-blue">
-              <i class="fas fa-couch project-icon-big"></i>
-            </div>
+            <img src="public/espaco.png" alt="Espaço Móveis Planejados" class="project-img">
             <span class="project-badge badge-blue">Site Real</span>
           </div>
           <div class="project-body">
@@ -129,23 +152,18 @@
               <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
             </div>
             <h3>Espaço Móveis Planejados</h3>
-            <p>Site institucional completo para empresa de móveis planejados, com catálogo de produtos, galeria de projetos e formulário de orçamento integrado.</p>
+            <p>Site institucional para empresa de móveis sob medida, com catálogo por ambiente, integração com WhatsApp para orçamentos e layout totalmente responsivo.</p>
             <div class="project-links">
               <a href="https://www.espacomoveisplanejados.com.br/" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
                 <i class="fas fa-external-link-alt"></i> Ver Projeto
-              </a>
-              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
-                <i class="fab fa-github"></i> GitHub
               </a>
             </div>
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card is-pink electric-border" style="--electric-border-color: #f472b6">
           <div class="project-img-wrap">
-            <div class="project-img-placeholder p-purple">
-              <i class="fas fa-box-open project-icon-big"></i>
-            </div>
+            <img src="public/make.png" alt="Meurer MakeUp" class="project-img">
             <span class="project-badge badge-purple">ERP</span>
           </div>
           <div class="project-body">
@@ -153,13 +171,10 @@
               <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
             </div>
             <h3>Meurer MakeUp</h3>
-            <p>Sistema ERP completo para gestão de salão de beleza: controle de estoque, agendamentos, clientes e relatórios financeiros integrados.</p>
+            <p>Aplicação full stack para gestão de salão, com módulos de agendamento, estoque, clientes e relatórios financeiros integrados.</p>
             <div class="project-links">
               <a href="https://make-frontend.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn-project btn-demo">
                 <i class="fas fa-external-link-alt"></i> Ver Projeto
-              </a>
-              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-project btn-git">
-                <i class="fab fa-github"></i> GitHub
               </a>
             </div>
           </div>
@@ -231,7 +246,7 @@
             <div class="skill-pill">
               <div class="skill-pill-top">
                 <i class="fab fa-git-alt skill-ico" style="color:#f34f29"></i>
-                <span>Git</span>
+                <span>Git/ GitHub</span>
                 <span class="skill-pct">82%</span>
               </div>
               <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
@@ -243,6 +258,22 @@
                 <span class="skill-pct">85%</span>
               </div>
               <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-python skill-ico" style="color:#3776ab"></i>
+                <span>Python</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-pill">
+              <div class="skill-pill-top">
+                <i class="fab fa-java skill-ico" style="color:#f89820"></i>
+                <span>Java</span>
+                <span class="skill-pct">78%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
             </div>
           </div>
         </div>
@@ -285,6 +316,20 @@
                 <p>Organizo prioridades e entregas com foco em prazos e qualidade.</p>
               </div>
             </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-bolt"></i></div>
+              <div class="soft-skill-info">
+                <strong>Proatividade</strong>
+                <p>Antecipo problemas e tomo iniciativa sem esperar ser solicitado, buscando sempre entregar além do esperado.</p>
+              </div>
+            </div>
+            <div class="soft-skill-item">
+              <div class="soft-skill-icon"><i class="fas fa-book-open"></i></div>
+              <div class="soft-skill-info">
+                <strong>Aprendizado Contínuo</strong>
+                <p>Busco constantemente novas tecnologias, práticas e conhecimentos para me manter atualizado e evoluir como profissional.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -300,75 +345,54 @@
       <div class="certs-grid">
 
         <div class="cert-card">
-          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a3a6e,#0d2040)">
-            <i class="fab fa-react" style="color:#61dafb;font-size:1.8rem"></i>
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a2a3e,#0d1a2e)">
+            <i class="fas fa-laptop" style="color:#60a5fa;font-size:1.8rem"></i>
           </div>
           <div class="cert-info">
-            <span class="cert-issuer">Rocketseat</span>
-            <h4>Ignite React</h4>
-            <p>Formação completa em React com hooks, context, performance e boas práticas.</p>
-            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2024</span>
+            <span class="cert-issuer">Senac Santa Catarina</span>
+            <h4>Técnico em Manutenção e Suporte em Informática</h4>
+            <p>Diagnóstico, suporte e reparos em hardware, software e instalação de redes de computadores.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2021 – 2022</span>
           </div>
-          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
-        </div>
-
-        <div class="cert-card">
-          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a4a2e,#0d2818)">
-            <i class="fab fa-node-js" style="color:#68a063;font-size:1.8rem"></i>
-          </div>
-          <div class="cert-info">
-            <span class="cert-issuer">Rocketseat</span>
-            <h4>Ignite Node.js</h4>
-            <p>Backend com Node.js, APIs REST, autenticação JWT, MongoDB e boas práticas.</p>
-            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2024</span>
-          </div>
-          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
-        </div>
-
-        <div class="cert-card">
-          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#2a1a3e,#180d2e)">
-            <i class="fab fa-js" style="color:#f7df1e;font-size:1.8rem"></i>
-          </div>
-          <div class="cert-info">
-            <span class="cert-issuer">Alura</span>
-            <h4>JavaScript Avançado</h4>
-            <p>ES6+, programação assíncrona, manipulação de DOM e padrões de projeto.</p>
-            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
-          </div>
-          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
         <div class="cert-card">
           <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a2e4a,#0d1a2e)">
-            <i class="fas fa-database" style="color:#4db33d;font-size:1.8rem"></i>
+            <i class="fab fa-java" style="color:#f89820;font-size:1.8rem"></i>
           </div>
           <div class="cert-info">
-            <span class="cert-issuer">MongoDB University</span>
-            <h4>MongoDB Developer</h4>
-            <p>Modelagem NoSQL, agregações, índices e boas práticas de banco de dados.</p>
-            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
+            <span class="cert-issuer">Udemy</span>
+            <h4>Java 40H</h4>
+            <p>Fundamentos e prática de Java com 40 horas de conteúdo abrangendo orientação a objetos, coleções e boas práticas.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2025</span>
           </div>
-          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+          <a href="docs/Java 40H.pdf" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
         <div class="cert-card">
-          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#2a1a1a,#2e0d0d)">
-            <i class="fab fa-git-alt" style="color:#f34f29;font-size:1.8rem"></i>
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a1a3e,#0d0d2e)">
+            <i class="fas fa-robot" style="color:#a78bfa;font-size:1.8rem"></i>
           </div>
           <div class="cert-info">
-            <span class="cert-issuer">GitHub Learning Lab</span>
-            <h4>Git & GitHub</h4>
-            <p>Versionamento, branching, pull requests, CI/CD e colaboração em projetos.</p>
-            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2023</span>
+            <span class="cert-issuer">Udemy</span>
+            <h4>n8n — Agentes de IA</h4>
+            <p>Automações de IA, agentes inteligentes e agentes de voz utilizando n8n para orquestração de fluxos.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2025</span>
           </div>
-          <a href="#" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
+          <a href="docs/n8n - Agentes de IA - Automações de IA.pdf" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
-        <div class="cert-card cert-add">
-          <div class="cert-add-inner">
-            <i class="fas fa-plus-circle"></i>
-            <p>Adicione seus certificados aqui</p>
+        <div class="cert-card">
+          <div class="cert-icon-wrap" style="background:linear-gradient(135deg,#1a3a1a,#0d2a0d)">
+            <i class="fas fa-brain" style="color:#4ade80;font-size:1.8rem"></i>
           </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Udemy</span>
+            <h4>Agno Framework</h4>
+            <p>Nova abordagem para criação de AI Agents com o Agno Framework, explorando arquiteturas modernas de inteligência artificial.</p>
+            <span class="cert-year"><i class="fas fa-calendar-alt"></i> 2025</span>
+          </div>
+          <a href="docs/Curso de Agno Framework.pdf" target="_blank" class="cert-link" title="Ver certificado"><i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
       </div>
@@ -387,10 +411,10 @@
             <div class="about-img-glow"></div>
           </div>
           <div class="about-socials">
-            <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="social-btn" title="E-mail"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/lessenko18/" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/thiago-lessenko-dos-santos-7954a6225/" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/thiagolessenko/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:thiagolessenko@gmail.com" class="social-btn" title="E-mail"><i class="fas fa-envelope"></i></a>
           </div>
         </div>
         <div class="about-text-col">
@@ -398,7 +422,7 @@
             Sou um desenvolvedor backend e fullstack apaixonado por criar soluções digitais que realmente funcionam e entregam valor.
           </p>
           <p>
-            Com foco em qualidade de código, performance e escalabilidade, atuo no desenvolvimento de aplicações web robustas — desde o planejamento da arquitetura até o deploy em produção. Tenho experiência com projetos reais, tanto para clientes externos quanto em iniciativas próprias.
+            Com foco em qualidade de código, performance e escalabilidade, atuo no desenvolvimento de aplicações web robustas desde o planejamento da arquitetura até o deploy em produção. Tenho experiência com projetos reais, tanto para clientes externos quanto em iniciativas próprias.
           </p>
           <p>
             Estou sempre em busca de aprender novas tecnologias e metodologias. Acredito que um bom desenvolvedor é aquele que resolve problemas de forma elegante e eficiente, não apenas quem escreve código.
@@ -410,71 +434,20 @@
             </div>
             <div class="highlight-item">
               <i class="fas fa-graduation-cap"></i>
-              <span>Análise e Desenvolvimento de Sistemas</span>
+              <span>Engenharia de Software</span>
             </div>
             <div class="highlight-item">
               <i class="fas fa-briefcase"></i>
               <span>Disponível para oportunidades</span>
             </div>
           </div>
-          <a href="#contato" class="btn btn-primary" style="margin-top:1.8rem;display:inline-flex;align-items:center;gap:8px;">
-            <i class="fas fa-paper-plane"></i> Vamos Conversar
+          <a href="https://wa.me/5547984026030" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:1.8rem;display:inline-flex;align-items:center;gap:8px;">
+            <i class="fab fa-whatsapp"></i> Vamos Conversar
           </a>
         </div>
       </div>
     </section>
 
-    <!-- CONTATO -->
-    <section class="section section-wrap" id="contato">
-      <div class="section-header">
-        <span class="section-tag">Contato</span>
-        <h2 class="section-title">Vamos <span class="text-brand">Trabalhar Juntos?</span></h2>
-        <p class="section-sub">Tem um projeto em mente ou quer bater um papo? Me manda uma mensagem!</p>
-      </div>
-      <div class="contact-layout">
-        <div class="contact-info">
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <div><strong>E-mail</strong><p>thiago@email.com</p></div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fab fa-github"></i></div>
-            <div><strong>GitHub</strong><p>github.com/thiago</p></div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
-            <div><strong>LinkedIn</strong><p>linkedin.com/in/thiago</p></div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-            <div><strong>WhatsApp</strong><p>(47) 9 9999-9999</p></div>
-          </div>
-        </div>
-        <form class="contact-form" id="contactForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Nome</label>
-              <input type="text" id="name" placeholder="Seu nome" required>
-            </div>
-            <div class="form-group">
-              <label for="email">E-mail</label>
-              <input type="email" id="email" placeholder="seu@email.com" required>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="subject">Assunto</label>
-            <input type="text" id="subject" placeholder="Sobre o que quer falar?">
-          </div>
-          <div class="form-group">
-            <label for="message">Mensagem</label>
-            <textarea id="message" rows="5" placeholder="Descreva seu projeto ou dúvida..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <i class="fas fa-paper-plane"></i> Enviar Mensagem
-          </button>
-        </form>
-      </div>
-    </section>
 
   </main>
 
@@ -486,9 +459,9 @@
       </div>
       <p>© <span id="year"></span> Thiago Lessenko • Todos os direitos reservados.</p>
       <div class="footer-socials">
-        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/lessenko18/" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/thiago-lessenko-dos-santos-7954a6225/" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/thiagolessenko/" title="Instagram"><i class="fab fa-instagram"></i></a>
       </div>
     </div>
   </footer>
