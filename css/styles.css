@@ -441,6 +441,7 @@ main, .section-wrap {
 .badge-green { background: rgba(46,204,154,0.2); color: var(--green); border: 1px solid rgba(46,204,154,0.35); }
 .badge-blue  { background: rgba(75,135,255,0.2); color: #7aaeff; border: 1px solid rgba(75,135,255,0.35); }
 .badge-purple{ background: rgba(168,85,247,0.2); color: #fff; border: 1px solid rgba(168,85,247,0.5); }
+.badge-red   { background: rgba(239,68,68,0.2); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
 
 .project-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
 .project-tags {
@@ -670,6 +671,28 @@ main, .section-wrap {
   color: var(--brand);
 }
 .cert-add-inner p { font-size: 0.85rem; color: var(--muted); }
+
+.credly-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.4));
+  transition: transform 0.25s;
+}
+.credly-float:hover { transform: translateY(-4px); }
+.credly-float-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+@media (max-width: 768px) { .credly-float { display: none; } }
 
 /* ===== SOBRE ===== */
 .about-layout {
